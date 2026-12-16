@@ -1,0 +1,6 @@
+{
+  "name": "STUDYFLOW",
+  "description": "Student task, assignment, and academic productivity management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
